@@ -1,0 +1,1 @@
+print("Men Python dasturlash tilini o‘rganmoqdaman.")
